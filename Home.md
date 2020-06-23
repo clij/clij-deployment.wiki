@@ -11,3 +11,7 @@ git clone --depth=50 --branch=master https://github.com/clij/$repo $repo
 ```
 Substitute the desired tag for **master**. Note that the tag must be the same for all the artifacts or individual artifact deployments will fail.
 
+## Maintenance required
+None except for updating version of clij-parent-pom in pom.xml when a new version is released.
+
+
